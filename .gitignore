@@ -1,0 +1,12 @@
+# Secrets and personal data never go into version control.
+.env
+*.db
+*.sqlite
+# Your real bank statements: keep them out of the repo.
+*.csv
+!sample_data/*.csv
+statements/
+# Python's own scratch files
+__pycache__/
+.venv/
+.pytest_cache/

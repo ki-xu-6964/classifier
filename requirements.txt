@@ -1,0 +1,5 @@
+# The add-on tools this project uses. Install them all with:
+#   pip install -r requirements.txt
+pandas==3.1.2      # reads and reshapes tables of data
+streamlit==1.68.0  # turns Python into a simple web page on your computer
+pytest==9.2.0      # runs the automated checks in tests/
