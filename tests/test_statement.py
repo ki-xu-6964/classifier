@@ -25,6 +25,9 @@ SAMPLE = Path(__file__).parent.parent / "sample_data" / "fake_bankwest.csv"
         ("VISA PURCHASE ANTHROPIC CLAUDE SAN FRANCISCO USD 20.00", "Anthropic Claude San Francisco"),
         ("DIRECT CREDIT LESS RENT REF 556677", "Less Rent"),
         ("PAYPAL *SPOTIFY 4029357733", "Spotify"),
+        # From a real Bankwest statement: the BSB and time must be removed
+        ("IB TRANSFER FROM 303-432-1234567 5:53AM", "Ib Transfer From"),
+        ("IB TRANSFER TO 302-985 1234567 11:02PM", "Ib Transfer To"),
         ("", ""),
     ],
 )

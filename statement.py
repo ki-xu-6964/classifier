@@ -79,7 +79,8 @@ JUNK_PATTERNS = [
     r"\b\d{1,2}/\d{1,2}(/\d{2,4})?\b",               # dates like 03/11 or 03/11/2026
     r"\b\d{4}-\d{2}-\d{2}\b",                        # dates like 2026-11-03
     r"\b\d{1,2}\s?(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*(\s?\d{2,4})?\b",
-    r"\b\d{1,2}:\d{2}(:\d{2})?\b",                   # times like 14:32
+    r"\b\d{1,2}:\d{2}(:\d{2})?\s?(AM|PM)?\b",       # times like 14:32 or 5:53AM
+    r"\b\d{3}-?\d{3}\b-?",                          # BSBs like 303-432 (private!)
     r"\b(AUD|USD|EUR|GBP|NZD|JPY|SGD|THB|IDR|CAD)\s?\d+[\.,]?\d*\b",  # "USD 12.50"
     r"\b\d+\.\d{2}\b",                               # stray amounts like 12.50
     r"\b\d{4,}\b",                                   # long numbers (terminal IDs, store numbers)

@@ -36,3 +36,5 @@ A tool on my computer that reads a bank statement CSV, sorts each transaction in
 - Just for me for now (single user, runs on my computer).
 - Monthly AI + search spend cap: $30.
 - Plan (source of truth): https://claude.ai/artifact/BdkbXyWohzi91vnhqh2NEV
+- Categories come from my categories.xlsx (same as the plan, but without "Real estate"). realestate.com charges are a software subscription, so they go to Subscriptions.
+- Code lives in the private repo github.com/ki-xu-6964/classifier.

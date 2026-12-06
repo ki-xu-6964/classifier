@@ -3,13 +3,17 @@
 A tool on your own computer that reads a Bankwest CSV statement, sorts each
 transaction into your categories, and learns from your approvals.
 
-**Built so far:** stage 1, reading and cleaning a statement.
+**Built so far:**
+- Stage 1: reading and cleaning a statement.
+- Stage 2: sorting each transaction into your categories using a rule book
+  you can view, edit and delete on the **Rule book** tab.
 
 ## What's in this folder
 
 | File | What it does |
 |---|---|
 | `statement.py` | Reads the CSV and cleans up merchant names |
+| `rules.py` | Your category list, the rule book, and how rules are matched |
 | `app.py` | The screen you look at in your browser |
 | `tests/` | Automated checks that the cleaning works |
 | `sample_data/fake_bankwest.csv` | A made-up statement to try before using your real one |
@@ -45,5 +49,10 @@ To run the automated checks: `python -m pytest`
 ## Keeping your data private
 
 The page runs only on your computer; your statement is not uploaded anywhere.
+Your rules are saved in `classifier.db`, a database file that's created the
+first time you run the app. It stays on your computer and never goes to GitHub.
+To start the rule book again from the starting rules, quit the app and delete
+that file.
+
 Keep your real statements in a folder called `statements/` inside this folder
 (or anywhere else). Real CSV files are kept out of GitHub automatically.
